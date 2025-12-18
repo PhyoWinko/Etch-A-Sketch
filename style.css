@@ -1,14 +1,16 @@
 .container {
     display: flex;
-    height: 224px;
-    width: 224px;
+    height: 960px;
+    width: 960px;
     flex-wrap: wrap;
-    border: 1px solid red;
+    border: 1px solid lightyellow;
 }
 
 .block {
     background-color: grey;
-    width: 50px;
-    height: 50px;
-    margin: 3px;
+    width: 240px;
+    height: 240px;
+    box-sizing: border-box;
+    border: 1px solid lightslategray;
+
 }
