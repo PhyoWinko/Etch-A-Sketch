@@ -11,8 +11,16 @@ const colorPicker = document.querySelector('#colorPicker');
 colorPicker.oninput = function() {
     color = `${this.value}`;
     console.log(color);
+    // turn off rainbow mode
+    isRainbow = false;
 }
 
+// rainbow mode
+let isRainbow = false;
+const rainbowBtn = document.querySelector('.rdnColorBtn');
+rainbowBtn.addEventListener('click', () => {
+    isRainbow = true;
+})
 
 // change pixel size according to user;
 function buildGrid(pixels) {
@@ -77,7 +85,16 @@ function draw() {
     })
 
     function drawColor(x) {
+        // if randomColor button press
+        if(isRainbow) {
+            const hexa = ["0", "1", "2", "3", "4", "5", "6", "7", "8", "9", "a", "b", "c", "d", "e", "f"];
+            color = "#"
+            for (let i=0; i < 6; i++) {
+                color = color + hexa[(Math.floor(Math.random() * 100)) % 16]
+            }
+        }
         x.style.backgroundColor = color;
+        console.log(color);
     }
 }
 
