@@ -43,7 +43,7 @@ function buildGrid(pixels) {
 const pixelbtn = document.querySelector('.pixelbtn');
 // ask user prompt the pixel squares
 pixelbtn.addEventListener('click', function() {
-    pixels = prompt("What is the number of square in new Pad?: ");
+    pixels = prompt("What is the number of square in new Pad?");
     // limit user input less than 100
     if (pixels > 100) return;
     pixels = pixels * pixels;

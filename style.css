@@ -1,9 +1,24 @@
 body {
     min-height: 100vh;
+    background-color: darkslateblue;
+    font-family:'Times New Roman', Times, serif;
+}
+
+.main {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.settingContainer {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    justify-content: center;
 }
 
 .pixelbtn {
-    height: 50px;
+    height: 40px;
     width: 200px;
     border: 2px solid royalblue;
     border-radius: 5px;
@@ -16,12 +31,12 @@ body {
     height: 960px;
     width: 960px;
     flex-wrap: wrap;
-    border: 6px solid lightyellow;
+    border: 6px solid yellow;
 }
 
 .block {
-    background-color: grey;
+    background-color: white;
     box-sizing: border-box;
-    border: 1px solid lightslategray;
+    border: 1px solid grey;
 
 }
