@@ -1,6 +1,6 @@
 body {
     min-height: 100vh;
-    background-color: darkslateblue;
+    background-color: #ffd166;
     font-family:'Times New Roman', Times, serif;
 }
 
@@ -11,20 +11,40 @@ body {
 }
 
 .settingContainer {
+    background-color: #599d8e;
     display: flex;
     flex-direction: column;
     gap: 20px;
     justify-content: center;
+    padding: 20px;
 }
 
 button {
     height: 50px;
-    width: 200px;
-    border: 2px solid royalblue;
+    width: 230px;
+    border: 2px solid #f17328;
     border-radius: 5px;
-    color: white;
-    background-color: grey;
+    color: #073b4c;
+    background-color: #f6fafb;
     font-size: 100%;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+form > * {
+    height: 50px;
+    font-size: 100%;
+    width: 230px;
+}
+
+label {
+    font-size: 135%;
+    color: #073b4c;
 }
 
 .container {
@@ -32,7 +52,7 @@ button {
     height: 960px;
     width: 960px;
     flex-wrap: wrap;
-    border: 6px solid yellow;
+    border: 20px solid #599d8e;
 }
 
 .block {
