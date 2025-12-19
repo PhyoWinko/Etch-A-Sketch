@@ -1,8 +1,8 @@
 // container to make grid
 const container = document.querySelector('.container')
 const containerSize = 960;
-// first pixel = 16
-let pixels = 16; // you have to divide container size 960px by 4 to get each block size
+// first pixel grid 16x16
+let pixels = 16 * 16; 
 
 
 // change pixel size according to user;
