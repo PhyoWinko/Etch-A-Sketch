@@ -1,9 +1,22 @@
+body {
+    min-height: 100vh;
+}
+
+.pixelbtn {
+    height: 50px;
+    width: 200px;
+    border: 2px solid royalblue;
+    border-radius: 5px;
+    color: white;
+    background-color: grey;
+}
+
 .container {
     display: flex;
     height: 960px;
     width: 960px;
     flex-wrap: wrap;
-    border: 1px solid lightyellow;
+    border: 6px solid lightyellow;
 }
 
 .block {

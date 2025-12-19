@@ -3,6 +3,15 @@ const container = document.querySelector('.container')
 const containerSize = 960;
 // first pixel grid 16x16
 let pixels = 16 * 16; 
+// default color = black
+let color = "black";
+
+// change color from user input 
+const colorPicker = document.querySelector('#colorPicker');
+colorPicker.oninput = function() {
+    color = `${this.value}`;
+    console.log(color);
+}
 
 
 // change pixel size according to user;
@@ -68,9 +77,10 @@ function draw() {
     })
 
     function drawColor(x) {
-        x.style.backgroundColor = "yellow";
+        x.style.backgroundColor = color;
     }
 }
+
 
 draw();
 
