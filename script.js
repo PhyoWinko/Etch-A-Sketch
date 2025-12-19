@@ -101,3 +101,9 @@ function draw() {
 
 draw();
 
+// reset drawed blocks by recreating blank blocks
+const resetBtn = document.querySelector(".resetBtn");
+resetBtn.addEventListener('click', function() {
+    buildGrid(pixels);
+})
+

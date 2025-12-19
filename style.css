@@ -17,13 +17,14 @@ body {
     justify-content: center;
 }
 
-.pixelbtn {
-    height: 40px;
+button {
+    height: 50px;
     width: 200px;
     border: 2px solid royalblue;
     border-radius: 5px;
     color: white;
     background-color: grey;
+    font-size: 100%;
 }
 
 .container {
